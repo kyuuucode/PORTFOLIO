@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuh Syakirin</title>
+    <!-- Font from google fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css"
+  rel="stylesheet"/>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader">
+        <div class="loader-text">Loading...</div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!--custom cursor-->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!--Navigation-->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">NOAH</div>
+        
+        <ul class="nav-links">
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#Projects">Projects</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+        <div style="display: flex; align-items: centerr;" >
+            <div class="theme-toggle" id="themeToggle">
+                <span class="theme-toggle-icon moon">🌙</span>
+                <span class="theme-toggle-icon sun">☀️</span>
+            </div>
+        </div>
+
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu-->
+     <div class="mobile-menu" id="mobileMenu">
+            <a href="#Home">Home</a>
+            <a href="#About">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#Projects">Projects</a>
+            <a href="#Contact">Contact</a>
+     </div>
+
+     <!-- Profile Section -->
+      <section id="Home" class="profile">
+        <div class="profile-bg"></div>
+
+        <div class="profile-content">
+            <h1 class="profile-title">My Portfolio</h1>
+            <h2 class="profile-subtitle">Hi, I'm Nuh Syakirin</h2>
+            <p class="profile-description">Academic Achiever with a caffeine dependency and a Wi-fi connection.</p>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/qeereennn/" target="_blank" rel="noopener noreferrer"><i class="bx bxl-instagram"></i>
+            </a>
+            <a href="https://github.com/kyuuucode" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/nuh-syakirin-768246362/" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin"></i>
+            </a>
+        </div>
+            <a href="#About" class="cta-button">More About Me</a>
+        </div>
+
+        <img class="profile-img" src="images/Nuh Syakirin PIC.png " alt="Nuh Syakirin PIC">
+        <spline-viewer class="profile-3d-model" url="https://prod.spline.design/AWcwymmB1EVZYdJa/scene.splinecode"></spline-viewer>
+    </section>
+
+    <!-- About Section -->
+    <section id="About">
+        <div class="about-section">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/Nuh Syakirin ABOUT.png" alt="About Image">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About me</h1>
+                    <p>Passionate about coding and solving real-world problems through creative, tech-driven solutions. Enjoys experimenting with new recipes as a form of innovation and exploring storytelling in Korean and Chinese dramas for cultural insight and inspiration. Recognized as a Yayasan Tunku Abdul Rahman (YTAR) Scholar, demonstrating strong leadership, resilience, and commitment to community impact through technology and education.</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-links" onclick="opentab('Achievements', event)">Achievements</p>
+                        <p class="tab-links" onclick="opentab('Experience', event)">Experience</p>
+                        <p class="tab-links" onclick="opentab('Education', event)">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="Achievements">
+                        <ul>
+                            <li><span>Foundation Students Completion Ceremony 2025, CFS UTP</span><br>First Class Award</li>
+                            <li><span>E-Sport: MLBB of May Jan Sports 2025, CFS UTP</span><br>First Runner Up</li>
+                            <li><span>Statmath Infographic Challenge ‘24, CFS UTP</span><br>Best Infographic Poster Award</li>
+                            <li><span>Majlis Anugerah Kualiti Murid (MAKMUR) ‘23/24, SMK Pantai</span><br>Anugerah Cemerlang SPM 2022</li>
+                            <li><span>Pertandingan Bahas Bahasa Melayu ala Parlimen, SMK Pantai</span><br>2nd Runner Up</li>
+                            <li><span>Anugerah Nilam WP Labuan 2022, JPWP Labuan</span><br>Champion (Group Category, Bahasa Melayu)</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="Experience">
+                        <ul>
+                            <li><span>SPM Inspiration: Path to Success Programme, SMK Pantai,</span><br>Speaker - 19 Ogos 2024</li>
+                            <li><span>CITRA Mestika, UTP</span><br>Adjudication Committee-2025</li>
+                            <li><span>CFS Oh My Code, UTP</span><br>Adjudication Assistant Head of Department-2025</li>
+                            <li><span>PETROBOTS Hackathon 2025, UTP</span><br>Participant</li>
+                            <li><span>YUTP & TAZU Scholars Townhall 2024, UTP</span><br>Secretariat Committee</li>
+                            <li><span>Pertandingan Tarian Piala Antap Budaya 2019, SMK Pantai</span><br>Team Leader-2019</li>
+                        </ul>
+                    </div>
+                      <div class="tab-contents" id="Education">
+                        <ul>
+                            <li><span>Bachelor Degree - 2025</span><br>Bachelor of Technology in Information Technology</li>
+                            <li><span>Foundation - 2025</span><br>Centre for Foundation Studies UTP,  Information Technology</li>
+                            <li><span>Sijil Peperiksaan Malaysia(SPM) - 2022</span><br>Sekolah Menengah Kebangsaan Pantai, Science Stream</li>
+                            <li><span>Ujian Pencapaian Sekolah Rendah - 2017</span><br>Sekolah Rendah Kebangsaan Kerupang</li>
+                            <li><span>Ujian Penilaian Kelas KAFA - 2016</span><br>Sekolah Rendah Agama Islam Lubok Temiang</li>
+                        </ul>
+                    </div>
+                    <a href="https://www.borneodailybulletin.com/qistina-alya-dan-fiedatul-eliya-cemerlang-spm-2022-smk-pantai/" class="btn" target="_blank" rel="noopener noreferrer">Article About Me</a>
+                </div>   
+            </div>
+        </div>
+    </div>
+</section>
+    
+<!----------Skills section---------->
+<section id="skills">
+    <h1 class="sub-title">My Skills</h1>
+    <div class="skills-list">
+        <div>
+            <i class='bx bxl-visual-studio'></i>
+            <h2>Visual Studio</h2>
+            <p>Developing efficient and interactive applications using modern programming languages within a powerful and flexible IDE environment.</p>
+            <a href="https://visualstudio.microsoft.com/" target="_blank">Learn more</a>
+        </div>
+        <div>
+            <i class='bx bxl-windows'></i>
+            <h2>Azure Fundamentals</h2>
+            <p>Building cloud-based solutions and understanding core Azure services such as compute, networking, storage, and security to support scalable applications.</p>
+             <a href="https://azure.microsoft.com/en-us/get-certified/azure-fundamentals/" target="_blank">Learn more</a>
+        </div>
+        <div>
+            <i class='bx bx-data'></i>
+            <h2>MySQL</h2>
+            <p>Designing and managing relational databases efficiently to ensure data accuracy, security, and high performance for web and software applications.</p>
+            <a href="https://www.mysql.com/" target="_blank">Learn more</a>
+        </div> 
+    </div>
+</section>
+
+<!-- project section -->
+<section id="Projects">
+  <h1 class="sub-title">My Projects(Click Card)</h1>
+  <div class="carousel-container"></div>
+  <div class="carousel">
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/Bahas.jpg" alt="Project 1" />
+        </div>
+        <div class="card-back">
+          <h3>Parliamentary Debate (Bahasa Melayu)</h3>
+          <p>Won 3rd Place at the State Level. It was an enriching experience where our team learned how to structure arguments, think critically, and communicate persuasively in a formal debate setting</p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/DTE.jpg" alt="Project 2" />
+        </div>
+        <div class="card-back">
+          <h3>Down to Earth (DTE) Project</h3>
+          <p>A community-driven initiative focused on environmental awareness and sustainable living. We organized activities that encouraged the public to adopt eco-friendly habits and understand the importance of protecting nature.</p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/Skuad Satria.jpg" alt="Project 3" />
+        </div>
+        <div class="card-back">
+          <h3>Skuad Satria by the Ministry of Youth and Sports</h3>
+          <p>Participated in a workshop that taught valuable skills on volunteerism and leadership. The program emphasized teamwork, empathy, and how to make a meaningful impact in our local communities.</p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="images/Hackathon.jpg" alt="Project 4" />
+        </div>
+        <div class="card-back">
+          <h3>PETROBOTS Hackathon</h3>
+          <p>Developed an innovative tech solution during a hackathon, focusing on solving real-world challenges through teamwork and creative problem-solving..</p>
+        </div>
+      </div>
+    </div>
+    <div class="btn-box">
+        <a href="#skills" class="btn2">More Coming Soon!!!</a>
+    </div>
+</section>
+
+<!----- Contact ----->
+<div id="Contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <div class="contact-email">
+                    <p><i class='bx bxl-gmail'></i>nuhsyakirin@gmail.com</p>
+                </div>
+                <a href="assets/cv.pdf" download="cv" class="btn btn2">Download CV</a>
+            </div>
+            <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="Email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+                <span id="msg"></span>
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+         <p>Copyright @ Nuh Syakirin. Made with <i class='bx bxs-heart'></i> by Nuh Syakirin</p>
+    </div>
+</div>
+
+    <!--3d model by spline-->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.10.86/build/spline-viewer.js"></script>
+
+    <!-- GSAP Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!--google sheet/database for contact-->
+    <script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbxl2RGSHryxk_SaazKMy_By603U5hsa-SzaNcASNDICdC4XFzIHx9BDhUiB1W0iyUp3/exec';
+    const form = document.forms['submit-to-google-sheet'];
+    const msg = document.getElementById("msg");
+
+    form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent succesfully"
+        setTimeout(function(){
+            msg.innerHTML = ""
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+     })
+    </script>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
+
